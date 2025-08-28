@@ -1,0 +1,5 @@
+type,amount,note
+deposit,100,initial funding
+withdraw,25.55,coffee & snacks
+withdraw,1000,too much
+deposit,50,payday top-up
